@@ -16,3 +16,8 @@ while songs_left > 0:
     #What numbers will be printed?
     #What will songs_left equal when the loop stops?
     #Why does the loops not run forever?
+    
+
+
+#How is a for loop different from a while loop
+#what makes a while loop stop
