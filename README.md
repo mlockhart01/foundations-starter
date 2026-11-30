@@ -24,4 +24,6 @@ The Python files can be opened and run using Thonny.
 - 'playlist_loops.py' is the in-class activity code.
 
 ##Materials
-- 
+- 'Homework_instructions.md' -- homework instrucitons
+- 'Loops_Instructions.md' -- In-class activity instructions
+- 'loop_instructor_guide.md' -- Instructor guide for in-class activity
