@@ -15,8 +15,11 @@ Trace the loop and keep track of how the variable changes each time it runs. Wri
 - How does "songs_left" change each time the loop runs?
 - Why does the loop stop?
 
-## What you're practicing
-- Using a for loop to go through items in a list
-- Understanding how a while loop repeats based on a condition
-- Tracing code and predicting output
-- Understanding how a variable changes and causes a loop to stop
+## Learning Goals
+By completing this activity, you will practice how to:
+
+- Use a for loop to go through items in a list.
+- Understand how a while loop repeats based on a condition.
+- Trace code and predict its output.
+- Understand how variables change during a loop.
+- Identify what causes a while loop to stop. 
