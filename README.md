@@ -1,24 +1,24 @@
-##CSC Learning by Crafting
+## CSC Learning by Crafting
 The homework assignment focuses on functions, and the in-class activity focuses on loops. Both activities use music and playlists as examples. 
 
-##Homework
+## Homework
 The homework helps students practice writing and using functions.
 
-#Outcomes
+## Outcomes
 - Write and call functions using parameters.
 - Use return values to perform calculations.
 - Use functions to calculate the total and average length of a playlist.
 
-##In-Class Activity
+## In-Class Activity
 The in-class activity focuses on practicing for and while loops by tracing code and predicting output.
 
-##Misconceptions
+## Misconceptions
 - Confusing how for loops and while loops work.
 - Not understanding how many times a loop runs.
 - Not recognizing how a variable changes during a loop.
 - Not understanding what causes a loop to stop.
 
-##Running the code
+## Running the code
 The Python files can be opened and run using Thonny. 
 - 'playlist_functions.py' is the Homework example code
 - 'playlist_loops.py' is the in-class activity code.
