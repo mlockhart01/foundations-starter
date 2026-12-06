@@ -1,4 +1,4 @@
-## CSC Learning by Crafting
+## CSC Foundations
 The homework assignment focuses on functions, and the in-class activity focuses on loops. Both activities use music and playlists as examples. 
 
 ## Homework
@@ -20,10 +20,13 @@ The in-class activity focuses on practicing for and while loops by tracing code 
 
 ## Running the code
 The Python files can be opened and run using Thonny. 
-- 'playlist_functions.py' is the Homework example code
-- 'playlist_loops.py' is the in-class activity code.
+- playlist_functions_starter.py --Homework starter code
+- playlist_functions.py -- Homework example code
+- playlist_loops.py -- in-class activity code.
 
-##Materials
-- 'Homework_instructions.md' -- homework instrucitons
-- 'Loops_Instructions.md' -- In-class activity instructions
-- 'loop_instructor_guide.md' -- Instructor guide for in-class activity
+## Materials
+- Homework_instructions.md -- homework instrucitons
+- Loops_Instructions.md -- In-class activity instructions
+- loop_instructor_guide.md -- Instructor guide for in-class activity
+
+All instructions, starter code, example code, and instructor materials are included in this repository. 
