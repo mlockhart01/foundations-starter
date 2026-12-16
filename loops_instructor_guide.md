@@ -14,6 +14,9 @@ Have students look at the first example and predict what will print before runni
 - The loop runs four times because there are four items in the list.
 - The variable "song" represents the current item from the list each time the loop runs.
 
+
+Encourage Students to explain their answers using the examples from the activity.
+
 **Misconceptions**
 - The loop only runs once because there is only one for statement.
 - "Song" keeps the same value instead of changing to the next item.
