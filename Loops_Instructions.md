@@ -30,13 +30,11 @@ Look at the code and trace what happens each time the loop runs. Write down what
 
 - What will the program print?
 - How many times will the loop run?
-- What does "song" represent each time the loop runs?
-- What happens to the variable "song" each time the loop runs?
+- What does the variable "song" represent, and how does its value change each time the loop runs?
 
 ## Prompt 2: While Loop
 Trace the loop and keep track of how the variable changes each time it runs. Write down what you think will print before running the code.
 
 - What numbers will be printed?
-- How does "songs_left" change each time the loop runs?
 - Why does the loop stop?
-- What is the value of "songs_left" after each time the loop runs?
+- How does the value of "songs_left" change each time the loop runs, and what is its value when the loop stops?
